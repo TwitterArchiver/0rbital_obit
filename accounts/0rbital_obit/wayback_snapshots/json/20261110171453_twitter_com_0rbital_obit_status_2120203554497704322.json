@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1781621357014286336",
+    "conversation_id": "2120086222936895624",
+    "created_at": "2026-11-10T17:14:53.000Z",
+    "display_text_range": [
+      15,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T18:14:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120203554497704322"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1528798633168347137",
+          "start": 0,
+          "username": "TomoriNao2022"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120203554497704322",
+    "in_reply_to_user_id": "1528798633168347137",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120086222936895624",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TomoriNao2022 复合维生素呃呃"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2120086217492762624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWwPLp7bkAA719X.jpg",
+        "width": 886
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1781621357014286336",
+        "conversation_id": "2120086222936895624",
+        "created_at": "2026-11-10T17:14:53.000Z",
+        "display_text_range": [
+          15,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T18:14:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120203554497704322"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1528798633168347137",
+              "start": 0,
+              "username": "TomoriNao2022"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120203554497704322",
+        "in_reply_to_user_id": "1528798633168347137",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120086222936895624",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TomoriNao2022 复合维生素呃呃"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120086217492762624"
+          ]
+        },
+        "author_id": "1528798633168347137",
+        "conversation_id": "2120086222936895624",
+        "created_at": "2026-11-10T09:28:39.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T10:28:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120086222936895624"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KTY8t8l7Bl",
+              "end": 35,
+              "expanded_url": "https://x.com/TomoriNao2022/status/2120086222936895624/photo/1",
+              "media_key": "3_2120086217492762624",
+              "start": 12,
+              "url": "https://t.co/KTY8t8l7Bl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120086222936895624",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120086217492762624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 594,
+          "impression_count": 625525,
+          "like_count": 1240,
+          "quote_count": 10,
+          "reply_count": 275,
+          "retweet_count": 60
+        },
+        "reply_settings": "everyone",
+        "text": "这什么德国货这么夸张。 https://t.co/KTY8t8l7Bl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-20T09:50:18.000Z",
+        "description": "一只小蜥蜴 ｜ 阴角 ｜半癫 半疯 半自理 半死 ｜ 极小的ego｜ 我知道你们这些stalker在看着我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fuckingmachine.com",
+                "end": 23,
+                "expanded_url": "http://www.fuckingmachine.com",
+                "start": 0,
+                "url": "https://t.co/o9LlaXBHau"
+              }
+            ]
+          }
+        },
+        "id": "1781621357014286336",
+        "is_identity_verified": false,
+        "location": "6:4",
+        "most_recent_tweet_id": "2120203554497704322",
+        "name": "日落龙舌兰🏳️‍⚧️🏴 🚷",
+        "pinned_tweet_id": "1863190982533013988",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1781621357014286336/1748869975",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909003286356561920/DQozY5IH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 195,
+          "following_count": 393,
+          "like_count": 1821,
+          "listed_count": 1,
+          "media_count": 82,
+          "tweet_count": 1216
+        },
+        "url": "https://t.co/o9LlaXBHau",
+        "username": "0rbital_obit",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-23T18:04:26.000Z",
+        "description": "この世の因果を・・・断ち切る！\nSubstack认真写点自己的事情：《Tomori的挣扎人生》\n部分内容X订阅同步更新 ↓\nhttps://t.co/b24Li3Rlt4\ntg:https://t.co/tcP7HcMg7G\ndc:https://t.co/kl3GSlXvsC",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tomorilife.substack.com",
+                "end": 85,
+                "expanded_url": "http://tomorilife.substack.com",
+                "start": 62,
+                "url": "https://t.co/b24Li3Rlt4"
+              },
+              {
+                "display_url": "t.me/+qvFgwaDEeg8wZ…",
+                "end": 112,
+                "expanded_url": "https://t.me/+qvFgwaDEeg8wZDBl",
+                "start": 89,
+                "url": "https://t.co/tcP7HcMg7G"
+              },
+              {
+                "display_url": "discord.gg/29bVRCcnf",
+                "end": 139,
+                "expanded_url": "https://discord.gg/29bVRCcnf",
+                "start": 116,
+                "url": "https://t.co/kl3GSlXvsC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+wVgo88kx8FphN…",
+                "end": 23,
+                "expanded_url": "https://t.me/+wVgo88kx8FphNjdl",
+                "start": 0,
+                "url": "https://t.co/K8jioEliU0"
+              }
+            ]
+          }
+        },
+        "id": "1528798633168347137",
+        "is_identity_verified": false,
+        "location": "神奈川県",
+        "most_recent_tweet_id": "2120200725833924994",
+        "name": "なおNaO",
+        "pinned_tweet_id": "2117878863061799242",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1528798633168347137/1653500269",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104535118375526400/YfPEgqxq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26232,
+          "following_count": 6511,
+          "like_count": 14276,
+          "listed_count": 75,
+          "media_count": 4533,
+          "tweet_count": 13975
+        },
+        "url": "https://t.co/K8jioEliU0",
+        "username": "TomoriNao2022",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1781621357014286336",
+    "conversation_id": "2114806706194530765",
+    "created_at": "2026-10-26T19:49:44.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T20:49:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114806706194530765"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/whyyoutouzhele…",
+          "end": 56,
+          "expanded_url": "https://twitter.com/whyyoutouzhele/status/2114537498898493644",
+          "start": 33,
+          "url": "https://t.co/qHMP7dfqlz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114806706194530765",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114537498898493644",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "能吃外面带的饭已经超过绝大部分学校了。这只是此后几十年监禁的开始 https://t.co/qHMP7dfqlz"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17733,
+        "height": 848,
+        "media_key": "13_2113987843630542848",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113987843630542848/img/JsRmfVusYjwlBGwa.jpg",
+        "public_metrics": {
+          "view_count": 71106
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113987843630542848/vid/avc1/320x530/OEsvN-1-O42eGPbN.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113987843630542848/vid/avc1/512x848/yscMZS5DhljZ2fp7.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113987843630542848/pl/NoIGzGWoj8Won3tv.m3u8?v=cfc"
+          }
+        ],
+        "width": 512
+      },
+      {
+        "height": 2034,
+        "media_key": "3_2113987874450194433",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVZkxXwWQAEd6sM.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1937,
+        "media_key": "3_2113987874458595328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVZkxXyWcAAIPOI.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2079,
+        "media_key": "3_2113987874748076032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVZkxY3XkAAin5v.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1781621357014286336",
+        "conversation_id": "2114806706194530765",
+        "created_at": "2026-10-26T19:49:44.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T20:49:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114806706194530765"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/whyyoutouzhele…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/whyyoutouzhele/status/2114537498898493644",
+              "start": 33,
+              "url": "https://t.co/qHMP7dfqlz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114806706194530765",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114537498898493644",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "能吃外面带的饭已经超过绝大部分学校了。这只是此后几十年监禁的开始 https://t.co/qHMP7dfqlz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113987843630542848",
+            "3_2113987874450194433",
+            "3_2113987874458595328",
+            "3_2113987874748076032"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114537498898493644",
+        "created_at": "2026-10-26T02:00:00.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T03:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114537498898493644"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sv04xnrVgU",
+              "end": 163,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2114537498898493644/video/1",
+              "media_key": "13_2113987843630542848",
+              "start": 140,
+              "url": "https://t.co/sv04xnrVgU"
+            },
+            {
+              "display_url": "pic.x.com/sv04xnrVgU",
+              "end": 163,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2114537498898493644/video/1",
+              "media_key": "3_2113987874450194433",
+              "start": 140,
+              "url": "https://t.co/sv04xnrVgU"
+            },
+            {
+              "display_url": "pic.x.com/sv04xnrVgU",
+              "end": 163,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2114537498898493644/video/1",
+              "media_key": "3_2113987874458595328",
+              "start": 140,
+              "url": "https://t.co/sv04xnrVgU"
+            },
+            {
+              "display_url": "pic.x.com/sv04xnrVgU",
+              "end": 163,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2114537498898493644/video/1",
+              "media_key": "3_2113987874748076032",
+              "start": 140,
+              "url": "https://t.co/sv04xnrVgU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114537498898493644",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113987843630542848"
+          },
+          {
+            "media_key": "3_2113987874450194433"
+          },
+          {
+            "media_key": "3_2113987874458595328"
+          },
+          {
+            "media_key": "3_2113987874748076032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 308,
+          "impression_count": 127919,
+          "like_count": 1490,
+          "quote_count": 28,
+          "reply_count": 219,
+          "retweet_count": 212
+        },
+        "reply_settings": "everyone",
+        "text": "10月24日，网友拍到，山东省实验中学家长隔着铁围栏给在校学生送饭。视频显示，学生坐在围栏内就餐，家长则坐在围栏外陪伴，围栏上方疑似还装有电网设施。  \n\n视频引发网友热议：\n“谁告诉我，现在这到底是怎么了”\n“放眼全球绝无仅有”\n“探监时间到了”\n“这样的教学方式真的对吗？” https://t.co/sv04xnrVgU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-20T09:50:18.000Z",
+        "description": "一只小蜥蜴 ｜ 阴角 ｜半癫 半疯 半自理 半死 ｜ 极小的ego｜ 我知道你们这些stalker在看着我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fuckingmachine.com",
+                "end": 23,
+                "expanded_url": "http://www.fuckingmachine.com",
+                "start": 0,
+                "url": "https://t.co/o9LlaXBHau"
+              }
+            ]
+          }
+        },
+        "id": "1781621357014286336",
+        "is_identity_verified": false,
+        "location": "6:4",
+        "most_recent_tweet_id": "2114806706194530765",
+        "name": "日落龙舌兰🏳️‍⚧️🏴 🚷",
+        "pinned_tweet_id": "1863190982533013988",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1781621357014286336/1748869975",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909003286356561920/DQozY5IH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 392,
+          "like_count": 1807,
+          "listed_count": 1,
+          "media_count": 81,
+          "tweet_count": 1206
+        },
+        "url": "https://t.co/o9LlaXBHau",
+        "username": "0rbital_obit",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2114801740944113864",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2092920054601990188",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2273458,
+          "following_count": 1084,
+          "like_count": 10648,
+          "listed_count": 8939,
+          "media_count": 55814,
+          "tweet_count": 63204
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
